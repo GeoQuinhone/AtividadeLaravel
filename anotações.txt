@@ -1,0 +1,8 @@
+O app.blade é o esqueleto do projeto, importamos ele nas páginas para reaproveitar o codigo]
+
+mechemos na reaproveitar
+
+no controller
+
+fizemos o post na route juntamente do forms na pagina de cadastrar o novo cliente, sempre utilizar o token para conseguir ter mais
+segurança no formulario, e na hora de fazer a função na controller remover o token pois ele nao vai pro banco
